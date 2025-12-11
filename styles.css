@@ -1,0 +1,418 @@
+/* =============== GLOBAL PAGE STYLING =============== */
+
+[data-testid="stAppViewContainer"] {
+    /* background: radial-gradient(circle at top left, #e0f0ff 0, #f8fbff 40%, #eef7ff 70%, #ffffff 100%); */
+    background: #DBEAFE;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(255, 255, 255, 0.0);
+}
+
+/* Make the app full width and reduce side padding to fit more like a full-page layout */
+.block-container {
+    padding-top: 0.8rem;
+    padding-bottom: 2.5rem;
+    max-width: none !important;
+    width: 100% !important;
+    padding-left: 2.0rem;
+    padding-right: 2.0rem;
+}
+
+/* Optionally reduce the left margin added by Streamlit's header/sidebars */
+[data-testid="stSidebar"] {
+    /* if you're not using a sidebar, this is harmless */
+    display: none;
+}
+
+
+/* =============== TOP NAVBAR =============== */
+
+.top-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(18px);
+    background: linear-gradient(to right, rgba(242, 249, 255, 0.85), rgba(222, 239, 255, 0.92));
+    border-radius: 16px;
+    border: 1px solid rgba(120, 170, 255, 0.25);
+    padding: 0.6rem 1.5rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.nav-logo-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #0d6efd, #1cb5e0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.nav-title-main {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color:#1B3C53
+}
+
+.nav-title-sub {
+    font-size: 0.75rem;
+    opacity: 0.7;
+    color:#1B3C53
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.85rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1b375b;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* =============== BUTTONS =============== */
+
+.btn-primary {
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem;
+    border: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, #0d6efd, #17a2ff);
+    color: white;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.4);
+    cursor: pointer;
+}
+
+.btn-outline {
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    background: white;
+    border: 1px solid rgba(13, 110, 253, 0.25);
+    color: #0d6efd;
+    cursor: pointer;
+}
+
+/* =============== HERO SECTION =============== */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(13, 110, 253, 0.06);
+    border: 1px solid rgba(13, 110, 253, 0.18);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 0.75rem;
+}
+
+.hero-title {
+    font-size: 2.1rem;
+    font-weight: 800;
+    line-height: 1.15;
+    background: linear-gradient(120deg, #0d6efd, #1cb5e0, #00b894);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 0.4rem;
+}
+
+.hero-subtitle {
+    font-size: 0.95rem;
+    max-width: 520px;
+    color: #344767;
+    opacity: 0.9;
+    margin-bottom: 0.9rem;
+}
+
+.hero-meta {
+    font-size: 0.78rem;
+    color: #5c6c85;
+}
+
+/* Right-side hero card */
+.hero-card {
+    border-radius: 18px;
+    padding: 1rem 1.1rem;
+    background: radial-gradient(circle at top left, #0d6efd, #1cb5e0);
+    box-shadow: 0 16px 35px rgba(15, 76, 129, 0.4);
+    color: white;
+}
+
+.hero-card-title {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.hero-chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-bottom: 0.7rem;
+}
+
+.hero-chip {
+    font-size: 0.72rem;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* =============== SECTION CARDS =============== */
+
+.section-card {
+    border-radius: 18px;
+    padding: 1.25rem 1.25rem 1rem 1.25rem;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(148, 163, 184, 0.32);
+    margin-top: 0.6rem;
+}
+
+/* =============== RESUlT CARD =============== */
+
+.result-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(34, 197, 94, 0.06);
+    border: 1px solid rgba(22, 163, 74, 0.35);
+    font-size: 0.78rem;
+    margin-top: 0.4rem;
+}
+
+.confidence-text {
+    font-size: 0.8rem;
+    color: #16a34a;
+    margin-top: 0.15rem;
+}
+
+/* Make Streamlit text area & uploader feel like cards */
+.stTextArea textarea {
+    border-radius: 12px !important;
+}
+
+[data-testid="stFileUploader"] {
+    border-radius: 12px;
+}
+
+/* Footer */
+.footer-note {
+    font-size: 0.75rem;
+    color: #6b7280;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* -------------------------
+   Accessibility / contrast fixes
+   (Add this at the end of styles.css)
+   ------------------------- */
+
+/* Make most on-page text dark for good contrast on light backgrounds */
+[data-testid="stAppViewContainer"] {
+    color: #1f2937; /* slate-800 - readable on light backgrounds */
+}
+
+/* Section card content (white card areas) should use dark text */
+.section-card,
+.section-card p,
+.section-card h3,
+.section-card li {
+    color: #334155; /* slightly softer dark */
+}
+
+/* Tip / small captions under buttons (Streamlit caption) */
+.stCaption,
+[data-testid="stMarkdownContainer"] .stCaption,
+.st-a11y-contrast {   /* fallback names */
+    color: #6b7280 !important; /* gray-500 */
+    opacity: 0.95 !important;
+    font-weight: 500;
+}
+
+/* Text area label or small form labels */
+[data-testid="stTextArea"] label,
+[data-testid="stTextInput"] label,
+label[for] {
+    color: #1f2937 !important;
+    font-weight: 600;
+}
+
+/* Make footer more readable */
+.footer-note {
+    color: #4b5563 !important;
+    opacity: 0.95;
+}
+
+/* Nav links (ensure visible on light header) */
+.nav-links a {
+    color: #0b3b5a !important;
+}
+
+/* Keep hero-card text white (card is darker gradient) */
+.hero-card {
+    color: #ffffff !important;
+}
+
+/* Tip: some Streamlit components render Markdown with nested divs —
+   target common markdown container too so text inside cards is dark */
+[data-testid="stMarkdownContainer"] .section-card,
+[data-testid="stMarkdownContainer"] .section-card * {
+    color: inherit !important;
+}
+
+/* Safeguard: override any white text inside light backgrounds */
+.section-card * {
+    color: #1f2937 !important;
+}
+
+/* But do not override inside hero-card (keep its white text) */
+.hero-card * {
+    color: #ffffff !important;
+}
+/* =========================
+   Contrast fixes (append to styles.css)
+   ========================= */
+
+/* General Markdown / paragraph / heading text in Streamlit containers */
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li,
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3,
+.stMarkdown,
+.stMarkdown p,
+.stText,
+.stCodeBlock {
+  color: #1f2937 !important;   /* slate-800: highly readable on light bg */
+}
+
+/* Captions / tips under controls */
+.stCaption,
+[data-testid="stCaption"] {
+  color: #6b7280 !important;   /* gray-500 */
+  opacity: 0.95 !important;
+  font-weight: 500 !important;
+}
+
+/* Text-area / input labels */
+label[for],
+[data-testid="stTextArea"] label,
+[data-testid="stTextInput"] label,
+.stTextInput label {
+  color: #111827 !important;   /* near-black for form labels */
+  font-weight: 600 !important;
+}
+
+/* File uploader label & helper text */
+[data-testid="stFileUploader"] {
+  color: #1f2937 !important;
+}
+[data-testid="stFileUploader"] .css-1kyxreq, /* fallback streamlit-generated classes */
+[data-testid="stFileUploader"] .stText,
+[data-testid="stFileUploader"] .stMarkdown {
+  color: #1f2937 !important;
+}
+
+/* Tabs: unselected (normal) and selected look */
+div[role="tablist"] > button[role="tab"] {
+  color: #0b3b5a !important;               /* dark-blue text when not active */
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 10px !important;
+  padding: 6px 10px !important;
+  font-weight: 600 !important;
+  opacity: 0.95 !important;
+}
+
+/* Active tab — make it a blue pill with white text */
+div[role="tablist"] > button[role="tab"][aria-selected="true"] {
+  background: linear-gradient(135deg, #0d6efd, #17a2ff) !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 18px rgba(13,110,253,0.18) !important;
+}
+
+/* Ensure the inactive tab doesn't blend into the background */
+div[role="tablist"] > button[role="tab"]:not([aria-selected="true"]) {
+  background: rgba(255,255,255,0.0) !important;
+}
+
+/* Section card content should be dark (white backgrounds) */
+.section-card,
+.section-card * {
+  color: #1f2937 !important;
+}
+
+/* Keep hero-card text white (do not override) */
+.hero-card,
+.hero-card * {
+  color: #ffffff !important;
+}
+
+/* Footer and meta text */
+.footer-note,
+.hero-meta {
+  color: #4b5563 !important;
+  opacity: 0.95 !important;
+}
+
+/* Small safeguard: if any element still ends up white on a light bg,
+   this will force it to dark unless it's a hero-card child */
+:where(.section-card, [data-testid="stMarkdownContainer"]) *:not(.hero-card *) {
+  color: #1f2937 !important;
+}
+
+/* ============================
+   FIX: Remove dark background from inline <code> 
+   (Streamlit uses <code> for text inside parentheses like .fasta, .fa, .txt)
+   ============================ */
+
+code {
+    background: transparent !important;   /* Remove black bg */
+    color: #1f2937 !important;            /* Slate-800 readable text */
+    padding: 0px 3px !important;          /* Optional spacing */
+    border-radius: 4px !important;        /* Cleaner look */
+    font-weight: 600 !important;
+    box-shadow: none !important;
+}
+
+/* For any code inside section cards (Markdown containers) */
+.section-card code,
+[data-testid="stMarkdownContainer"] code {
+    background: transparent !important;
+    color: #1f2937 !important;
+}
